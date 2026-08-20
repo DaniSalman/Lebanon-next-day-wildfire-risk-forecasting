@@ -87,7 +87,11 @@ python src/build_dataset.py
 python src/train.py
 python src/make_map.py
 python src/robustness.py
+python src/make_pdf.py                    # optional: renders report/report.pdf
 ```
+
+`src/config.py` holds shared settings (bounding box, date range, grid size) and
+is imported by the others rather than run directly.
 
 Runs entirely on CPU. No GPU required.
 
