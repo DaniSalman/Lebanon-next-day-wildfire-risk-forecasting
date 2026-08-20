@@ -99,10 +99,14 @@ def main() -> None:
         if (FIGURES / name).exists()
     )
     # Drop the figure-index table at the end and append real figures instead.
+    # The trailing repo-URL footer lives after that heading, so re-add it here
+    # rather than losing it with the table.
     marker = "<h3>Figures</h3>"
     if marker in body:
         body = body.split(marker)[0]
-    body += "<h2>Figures</h2>" + figs
+    body += ("<h2>Figures</h2>" + figs
+             + f'<hr/><p class="byline"><em>Code and figures: '
+               f'{repo_url()}</em></p>')
 
     HTML.write_text(
         f"<!doctype html><html><head><meta charset='utf-8'>"
