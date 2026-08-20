@@ -1,0 +1,3861 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_884ef08ab6dad3cb2104c073aa5aa1a5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_884ef08ab6dad3cb2104c073aa5aa1a5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_884ef08ab6dad3cb2104c073aa5aa1a5 = L.map(
+                "map_884ef08ab6dad3cb2104c073aa5aa1a5",
+                {
+                    center: [33.88, 35.88],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_cf78e47bb6a9ecb5077ad3819bf0db38 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cf78e47bb6a9ecb5077ad3819bf0db38.addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            var rectangle_4153c229add8447d06883bfaf566753f = L.rectangle(
+                [[33.050000000000004, 35.1], [33.15, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc512b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4153c229add8447d06883bfaf566753f.bindTooltip(
+                `<div>
+                     cell 0_0<br>mean risk 0.0094<br>actual fire days 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_18d0d37e8a6e0987a656c7353a3ce2bb = L.rectangle(
+                [[33.050000000000004, 35.2], [33.15, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc6631", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_18d0d37e8a6e0987a656c7353a3ce2bb.bindTooltip(
+                `<div>
+                     cell 0_1<br>mean risk 0.0090<br>actual fire days 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_54beee41b7785e8b0b0f0fd8a3612640 = L.rectangle(
+                [[33.050000000000004, 36.1], [33.15, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_54beee41b7785e8b0b0f0fd8a3612640.bindTooltip(
+                `<div>
+                     cell 0_10<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c9b3cabecf23dabf1ec67952bebc912d = L.rectangle(
+                [[33.050000000000004, 36.2], [33.15, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c9b3cabecf23dabf1ec67952bebc912d.bindTooltip(
+                `<div>
+                     cell 0_11<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_077272c2ad0dca1ecda370720de6e3d9 = L.rectangle(
+                [[33.050000000000004, 36.300000000000004], [33.15, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_077272c2ad0dca1ecda370720de6e3d9.bindTooltip(
+                `<div>
+                     cell 0_12<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8115bd538f497c7d0ef6584fe72a644f = L.rectangle(
+                [[33.050000000000004, 36.400000000000006], [33.15, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8115bd538f497c7d0ef6584fe72a644f.bindTooltip(
+                `<div>
+                     cell 0_13<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fdc88bbc20a7a7cf9439ab9c07915501 = L.rectangle(
+                [[33.050000000000004, 36.5], [33.15, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff2ac", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fdc88bbc20a7a7cf9439ab9c07915501.bindTooltip(
+                `<div>
+                     cell 0_14<br>mean risk 0.0047<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1f7504032982e979b250c56cd75a2d6a = L.rectangle(
+                [[33.050000000000004, 35.300000000000004], [33.15, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#eb2b21", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1f7504032982e979b250c56cd75a2d6a.bindTooltip(
+                `<div>
+                     cell 0_2<br>mean risk 0.0102<br>actual fire days 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b743f7c95f42d50480d6065600676a67 = L.rectangle(
+                [[33.050000000000004, 35.400000000000006], [33.15, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e9261f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b743f7c95f42d50480d6065600676a67.bindTooltip(
+                `<div>
+                     cell 0_3<br>mean risk 0.0103<br>actual fire days 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_5e2d9b1c954d0d810c2efa771ecf1bf2 = L.rectangle(
+                [[33.050000000000004, 35.5], [33.15, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d51020", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_5e2d9b1c954d0d810c2efa771ecf1bf2.bindTooltip(
+                `<div>
+                     cell 0_4<br>mean risk 0.0110<br>actual fire days 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f8981985a1b8582e047206e29d341bd4 = L.rectangle(
+                [[33.050000000000004, 35.6], [33.15, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea848", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f8981985a1b8582e047206e29d341bd4.bindTooltip(
+                `<div>
+                     cell 0_5<br>mean risk 0.0076<br>actual fire days 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_18b8fe6b0d7f44010a50fdc7967c5f06 = L.rectangle(
+                [[33.050000000000004, 35.7], [33.15, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedd7e", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_18b8fe6b0d7f44010a50fdc7967c5f06.bindTooltip(
+                `<div>
+                     cell 0_6<br>mean risk 0.0060<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0395b8f145abb0fef25236459e3663ae = L.rectangle(
+                [[33.050000000000004, 35.800000000000004], [33.15, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fede80", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_0395b8f145abb0fef25236459e3663ae.bindTooltip(
+                `<div>
+                     cell 0_7<br>mean risk 0.0059<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_82b8297abc32346b5cad8b9ee00cf655 = L.rectangle(
+                [[33.050000000000004, 35.900000000000006], [33.15, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_82b8297abc32346b5cad8b9ee00cf655.bindTooltip(
+                `<div>
+                     cell 0_8<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6ee8febca02cfd651b6f5709887980ed = L.rectangle(
+                [[33.050000000000004, 36.0], [33.15, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeea3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6ee8febca02cfd651b6f5709887980ed.bindTooltip(
+                `<div>
+                     cell 0_9<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_22d4e320c84b7f6c316e75e894f94f54 = L.rectangle(
+                [[34.050000000000004, 36.1], [34.15, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeea3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_22d4e320c84b7f6c316e75e894f94f54.bindTooltip(
+                `<div>
+                     cell 10_10<br>mean risk 0.0050<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_99e17fd20bdbe07ffdfe7d5466c27581 = L.rectangle(
+                [[34.050000000000004, 36.2], [34.15, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_99e17fd20bdbe07ffdfe7d5466c27581.bindTooltip(
+                `<div>
+                     cell 10_11<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_3c4ac2a567f27b70853066ce61881d6f = L.rectangle(
+                [[34.050000000000004, 36.300000000000004], [34.15, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0a8", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_3c4ac2a567f27b70853066ce61881d6f.bindTooltip(
+                `<div>
+                     cell 10_12<br>mean risk 0.0048<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_00b25e222276ffcf2ed9a26e22c1a435 = L.rectangle(
+                [[34.050000000000004, 36.400000000000006], [34.15, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_00b25e222276ffcf2ed9a26e22c1a435.bindTooltip(
+                `<div>
+                     cell 10_13<br>mean risk 0.0047<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_667818751b9062d6981189cd5e3bdca9 = L.rectangle(
+                [[34.050000000000004, 36.5], [34.15, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff7b7", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_667818751b9062d6981189cd5e3bdca9.bindTooltip(
+                `<div>
+                     cell 10_14<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e3276fabd428511b2096cbc3ac5ea7ab = L.rectangle(
+                [[34.050000000000004, 35.300000000000004], [34.15, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e3276fabd428511b2096cbc3ac5ea7ab.bindTooltip(
+                `<div>
+                     cell 10_2<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_cdfd79812e73a588e0bf01c338f016b7 = L.rectangle(
+                [[34.050000000000004, 35.400000000000006], [34.15, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_cdfd79812e73a588e0bf01c338f016b7.bindTooltip(
+                `<div>
+                     cell 10_3<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_357149d066d717d19baa3e0004a1ad5c = L.rectangle(
+                [[34.050000000000004, 35.5], [34.15, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9bd", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_357149d066d717d19baa3e0004a1ad5c.bindTooltip(
+                `<div>
+                     cell 10_4<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b6268310972a2cba129275424d64977a = L.rectangle(
+                [[34.050000000000004, 35.6], [34.15, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b5", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b6268310972a2cba129275424d64977a.bindTooltip(
+                `<div>
+                     cell 10_5<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c49d138225e42f62dffaa801805d05d8 = L.rectangle(
+                [[34.050000000000004, 35.7], [34.15, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe998", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c49d138225e42f62dffaa801805d05d8.bindTooltip(
+                `<div>
+                     cell 10_6<br>mean risk 0.0053<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a0383a75445bb76d07d2b59873e5d5b5 = L.rectangle(
+                [[34.050000000000004, 35.800000000000004], [34.15, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedd7e", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_a0383a75445bb76d07d2b59873e5d5b5.bindTooltip(
+                `<div>
+                     cell 10_7<br>mean risk 0.0060<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1a8664d3198494b4831c304e16f40a4b = L.rectangle(
+                [[34.050000000000004, 35.900000000000006], [34.15, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1a8664d3198494b4831c304e16f40a4b.bindTooltip(
+                `<div>
+                     cell 10_8<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2f1cfdf19db2e0af7b8bf36bab50ee2d = L.rectangle(
+                [[34.050000000000004, 36.0], [34.15, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffefa5", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2f1cfdf19db2e0af7b8bf36bab50ee2d.bindTooltip(
+                `<div>
+                     cell 10_9<br>mean risk 0.0049<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f9b1f71707431c5c29b7a2a7d176df6c = L.rectangle(
+                [[34.150000000000006, 36.1], [34.25, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f9b1f71707431c5c29b7a2a7d176df6c.bindTooltip(
+                `<div>
+                     cell 11_10<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fcc10980b2f0a03bb6cc2136f2ca32cb = L.rectangle(
+                [[34.150000000000006, 36.2], [34.25, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea044", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fcc10980b2f0a03bb6cc2136f2ca32cb.bindTooltip(
+                `<div>
+                     cell 11_11<br>mean risk 0.0078<br>actual fire days 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2bbb7daf3577c1e29a308f8e95e1a8eb = L.rectangle(
+                [[34.150000000000006, 36.300000000000004], [34.25, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeda0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2bbb7daf3577c1e29a308f8e95e1a8eb.bindTooltip(
+                `<div>
+                     cell 11_12<br>mean risk 0.0051<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c31887100ba6946e310883d9b09db7f0 = L.rectangle(
+                [[34.150000000000006, 36.400000000000006], [34.25, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c31887100ba6946e310883d9b09db7f0.bindTooltip(
+                `<div>
+                     cell 11_13<br>mean risk 0.0048<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_afd55185480d9ec1714d2afe11c9d1d2 = L.rectangle(
+                [[34.150000000000006, 36.5], [34.25, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff7b7", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_afd55185480d9ec1714d2afe11c9d1d2.bindTooltip(
+                `<div>
+                     cell 11_14<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_af8e9bb8630bc3eafa903c18db336e7c = L.rectangle(
+                [[34.150000000000006, 35.300000000000004], [34.25, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_af8e9bb8630bc3eafa903c18db336e7c.bindTooltip(
+                `<div>
+                     cell 11_2<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1c302c7fe65abb82f77131acd06e01de = L.rectangle(
+                [[34.150000000000006, 35.400000000000006], [34.25, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1c302c7fe65abb82f77131acd06e01de.bindTooltip(
+                `<div>
+                     cell 11_3<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_87ecff027c9d98c94abbea60814fb6f3 = L.rectangle(
+                [[34.150000000000006, 35.5], [34.25, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9bd", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_87ecff027c9d98c94abbea60814fb6f3.bindTooltip(
+                `<div>
+                     cell 11_4<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_3a49fb24e89792cc9d72743904065762 = L.rectangle(
+                [[34.150000000000006, 35.6], [34.25, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee085", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_3a49fb24e89792cc9d72743904065762.bindTooltip(
+                `<div>
+                     cell 11_5<br>mean risk 0.0057<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e5737a7aae7d46ddb7ac3aea76567e24 = L.rectangle(
+                [[34.150000000000006, 35.7], [34.25, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeda1", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e5737a7aae7d46ddb7ac3aea76567e24.bindTooltip(
+                `<div>
+                     cell 11_6<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_352b9cbf2325d2e2a4da9a64503499ff = L.rectangle(
+                [[34.150000000000006, 35.800000000000004], [34.25, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeb9c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_352b9cbf2325d2e2a4da9a64503499ff.bindTooltip(
+                `<div>
+                     cell 11_7<br>mean risk 0.0051<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_59756298db84187de3fb72fdaa6cc42c = L.rectangle(
+                [[34.150000000000006, 35.900000000000006], [34.25, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_59756298db84187de3fb72fdaa6cc42c.bindTooltip(
+                `<div>
+                     cell 11_8<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b46a8f199bb46c5c8b9cc092db67601e = L.rectangle(
+                [[34.150000000000006, 36.0], [34.25, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0a8", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b46a8f199bb46c5c8b9cc092db67601e.bindTooltip(
+                `<div>
+                     cell 11_9<br>mean risk 0.0048<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_daab3c0733548140e918ae9b88f3e2cc = L.rectangle(
+                [[34.25, 36.1], [34.349999999999994, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe691", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_daab3c0733548140e918ae9b88f3e2cc.bindTooltip(
+                `<div>
+                     cell 12_10<br>mean risk 0.0055<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_94c4f9e04cc90b0cf34a518636838321 = L.rectangle(
+                [[34.25, 36.2], [34.349999999999994, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0a7", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_94c4f9e04cc90b0cf34a518636838321.bindTooltip(
+                `<div>
+                     cell 12_11<br>mean risk 0.0049<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b642838b9751ac52b43b1500a4a80082 = L.rectangle(
+                [[34.25, 36.300000000000004], [34.349999999999994, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed572", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b642838b9751ac52b43b1500a4a80082.bindTooltip(
+                `<div>
+                     cell 12_12<br>mean risk 0.0063<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_62231ca4cc4cb0070f55e4e04dab1929 = L.rectangle(
+                [[34.25, 36.400000000000006], [34.349999999999994, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe48d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_62231ca4cc4cb0070f55e4e04dab1929.bindTooltip(
+                `<div>
+                     cell 12_13<br>mean risk 0.0055<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_61f7e9a2c37d57898c06e7d85d946045 = L.rectangle(
+                [[34.25, 36.5], [34.349999999999994, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff2ac", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_61f7e9a2c37d57898c06e7d85d946045.bindTooltip(
+                `<div>
+                     cell 12_14<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b2bb070467c879c5d14a2ccffc98d7a7 = L.rectangle(
+                [[34.25, 35.300000000000004], [34.349999999999994, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b2bb070467c879c5d14a2ccffc98d7a7.bindTooltip(
+                `<div>
+                     cell 12_2<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2ec20b888e66425f67ca066c1ba960b6 = L.rectangle(
+                [[34.25, 35.400000000000006], [34.349999999999994, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2ec20b888e66425f67ca066c1ba960b6.bindTooltip(
+                `<div>
+                     cell 12_3<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_59c033f670d5a19721ffe56525674733 = L.rectangle(
+                [[34.25, 35.5], [34.349999999999994, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_59c033f670d5a19721ffe56525674733.bindTooltip(
+                `<div>
+                     cell 12_4<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f82d75cb04a83b0c63925addece17b6d = L.rectangle(
+                [[34.25, 35.6], [34.349999999999994, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff8ba", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f82d75cb04a83b0c63925addece17b6d.bindTooltip(
+                `<div>
+                     cell 12_5<br>mean risk 0.0044<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7101cd827867bfa7e6583f7e1e5066b5 = L.rectangle(
+                [[34.25, 35.7], [34.349999999999994, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c00225", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_7101cd827867bfa7e6583f7e1e5066b5.bindTooltip(
+                `<div>
+                     cell 12_6<br>mean risk 0.0116<br>actual fire days 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_66b762ae3e71658af0e00cb20744b618 = L.rectangle(
+                [[34.25, 35.800000000000004], [34.349999999999994, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd933f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_66b762ae3e71658af0e00cb20744b618.bindTooltip(
+                `<div>
+                     cell 12_7<br>mean risk 0.0082<br>actual fire days 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c6173625790f5c6ed8efb057ee7aa145 = L.rectangle(
+                [[34.25, 35.900000000000006], [34.349999999999994, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe48d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c6173625790f5c6ed8efb057ee7aa145.bindTooltip(
+                `<div>
+                     cell 12_8<br>mean risk 0.0055<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d88c4e9a8aef4b45356fdb2860e2ee6c = L.rectangle(
+                [[34.25, 36.0], [34.349999999999994, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0a7", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d88c4e9a8aef4b45356fdb2860e2ee6c.bindTooltip(
+                `<div>
+                     cell 12_9<br>mean risk 0.0049<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_cba85f354bed399d84d79516e7454aef = L.rectangle(
+                [[34.35, 36.1], [34.449999999999996, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea044", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_cba85f354bed399d84d79516e7454aef.bindTooltip(
+                `<div>
+                     cell 13_10<br>mean risk 0.0078<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e5beadbb24c2f859f2a919f1ec8c6703 = L.rectangle(
+                [[34.35, 36.2], [34.449999999999996, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedf83", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e5beadbb24c2f859f2a919f1ec8c6703.bindTooltip(
+                `<div>
+                     cell 13_11<br>mean risk 0.0058<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e0cb6eea9e8fc344c922ede8a1541574 = L.rectangle(
+                [[34.35, 36.300000000000004], [34.449999999999996, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee085", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e0cb6eea9e8fc344c922ede8a1541574.bindTooltip(
+                `<div>
+                     cell 13_12<br>mean risk 0.0057<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_81422f75dd6d11c7ea5f3f3f9cf1cfb3 = L.rectangle(
+                [[34.35, 36.400000000000006], [34.449999999999996, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe895", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_81422f75dd6d11c7ea5f3f3f9cf1cfb3.bindTooltip(
+                `<div>
+                     cell 13_13<br>mean risk 0.0053<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1373bba11b4186268f9ec49d46d25d93 = L.rectangle(
+                [[34.35, 36.5], [34.449999999999996, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe998", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1373bba11b4186268f9ec49d46d25d93.bindTooltip(
+                `<div>
+                     cell 13_14<br>mean risk 0.0053<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ba121a7ae44ef0613d10a0e33ab69c4d = L.rectangle(
+                [[34.35, 35.300000000000004], [34.449999999999996, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ba121a7ae44ef0613d10a0e33ab69c4d.bindTooltip(
+                `<div>
+                     cell 13_2<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ce74add0aaf724068436b7ad43cb0bfd = L.rectangle(
+                [[34.35, 35.400000000000006], [34.449999999999996, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ce74add0aaf724068436b7ad43cb0bfd.bindTooltip(
+                `<div>
+                     cell 13_3<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_bd4791be5df784b426c41832ac3ef5e4 = L.rectangle(
+                [[34.35, 35.5], [34.449999999999996, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_bd4791be5df784b426c41832ac3ef5e4.bindTooltip(
+                `<div>
+                     cell 13_4<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4b7b472d81e1be9ed07b8c59656ed0b8 = L.rectangle(
+                [[34.35, 35.6], [34.449999999999996, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffcc4", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4b7b472d81e1be9ed07b8c59656ed0b8.bindTooltip(
+                `<div>
+                     cell 13_5<br>mean risk 0.0041<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9b0db61978ac6d7c46094843fdf46f86 = L.rectangle(
+                [[34.35, 35.7], [34.449999999999996, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedf83", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9b0db61978ac6d7c46094843fdf46f86.bindTooltip(
+                `<div>
+                     cell 13_6<br>mean risk 0.0058<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d456674f04f79399ee78f0473023497b = L.rectangle(
+                [[34.35, 35.800000000000004], [34.449999999999996, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd933f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d456674f04f79399ee78f0473023497b.bindTooltip(
+                `<div>
+                     cell 13_7<br>mean risk 0.0082<br>actual fire days 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a3c46b5f96a048c4927b617b62d55410 = L.rectangle(
+                [[34.35, 35.900000000000006], [34.449999999999996, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea546", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_a3c46b5f96a048c4927b617b62d55410.bindTooltip(
+                `<div>
+                     cell 13_8<br>mean risk 0.0077<br>actual fire days 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_eb9a39f800e40958acd5c1d046330fa2 = L.rectangle(
+                [[34.35, 36.0], [34.449999999999996, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd7e38", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_eb9a39f800e40958acd5c1d046330fa2.bindTooltip(
+                `<div>
+                     cell 13_9<br>mean risk 0.0086<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_51ece7b4805f73fabcebcea8b9053e8d = L.rectangle(
+                [[34.45, 36.1], [34.55, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd8f3d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_51ece7b4805f73fabcebcea8b9053e8d.bindTooltip(
+                `<div>
+                     cell 14_10<br>mean risk 0.0083<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_3e1bd31c3816bd49bd9ffeaa8feef1a2 = L.rectangle(
+                [[34.45, 36.2], [34.55, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd9a42", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_3e1bd31c3816bd49bd9ffeaa8feef1a2.bindTooltip(
+                `<div>
+                     cell 14_11<br>mean risk 0.0080<br>actual fire days 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f282c01b6b7ab12e2e73ddcf4baf8470 = L.rectangle(
+                [[34.45, 36.300000000000004], [34.55, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedd7e", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f282c01b6b7ab12e2e73ddcf4baf8470.bindTooltip(
+                `<div>
+                     cell 14_12<br>mean risk 0.0060<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_691babd48ea57769c15dc84b9763daf3 = L.rectangle(
+                [[34.45, 36.400000000000006], [34.55, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea145", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_691babd48ea57769c15dc84b9763daf3.bindTooltip(
+                `<div>
+                     cell 14_13<br>mean risk 0.0078<br>actual fire days 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4b6f2c2a23ea25d27ffb8c0e1aa60dd6 = L.rectangle(
+                [[34.45, 36.5], [34.55, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd7435", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4b6f2c2a23ea25d27ffb8c0e1aa60dd6.bindTooltip(
+                `<div>
+                     cell 14_14<br>mean risk 0.0088<br>actual fire days 10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_27915771c2946d55406c5f014bb6c8a9 = L.rectangle(
+                [[34.45, 35.300000000000004], [34.55, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_27915771c2946d55406c5f014bb6c8a9.bindTooltip(
+                `<div>
+                     cell 14_2<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b934960705854d082740dd18da0ad00a = L.rectangle(
+                [[34.45, 35.400000000000006], [34.55, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b934960705854d082740dd18da0ad00a.bindTooltip(
+                `<div>
+                     cell 14_3<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_753f35afb36673d2bddbbbd28ea0a11b = L.rectangle(
+                [[34.45, 35.5], [34.55, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_753f35afb36673d2bddbbbd28ea0a11b.bindTooltip(
+                `<div>
+                     cell 14_4<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d90ea9615e063031ccfdc84f5d0b4ab5 = L.rectangle(
+                [[34.45, 35.6], [34.55, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffcc4", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d90ea9615e063031ccfdc84f5d0b4ab5.bindTooltip(
+                `<div>
+                     cell 14_5<br>mean risk 0.0041<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_60b8ef16738aa2c45dad0d93c64e39c0 = L.rectangle(
+                [[34.45, 35.7], [34.55, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_60b8ef16738aa2c45dad0d93c64e39c0.bindTooltip(
+                `<div>
+                     cell 14_6<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2b74ae3cb3322a17ba1240e1a49b70d0 = L.rectangle(
+                [[34.45, 35.800000000000004], [34.55, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f13624", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2b74ae3cb3322a17ba1240e1a49b70d0.bindTooltip(
+                `<div>
+                     cell 14_7<br>mean risk 0.0100<br>actual fire days 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8acee7785301ea75608a88a507270bb0 = L.rectangle(
+                [[34.45, 35.900000000000006], [34.55, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#800026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8acee7785301ea75608a88a507270bb0.bindTooltip(
+                `<div>
+                     cell 14_8<br>mean risk 0.0130<br>actual fire days 22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e67f4e85119d64d7f0888fd7032cc444 = L.rectangle(
+                [[34.45, 36.0], [34.55, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f74327", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e67f4e85119d64d7f0888fd7032cc444.bindTooltip(
+                `<div>
+                     cell 14_9<br>mean risk 0.0097<br>actual fire days 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8c6e3acb0b657a91a993c97b6cff588c = L.rectangle(
+                [[34.550000000000004, 36.1], [34.65, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ce0c22", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8c6e3acb0b657a91a993c97b6cff588c.bindTooltip(
+                `<div>
+                     cell 15_10<br>mean risk 0.0112<br>actual fire days 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2a7c2ccffe0680fbe1f4f407beaa5f14 = L.rectangle(
+                [[34.550000000000004, 36.2], [34.65, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd7435", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2a7c2ccffe0680fbe1f4f407beaa5f14.bindTooltip(
+                `<div>
+                     cell 15_11<br>mean risk 0.0088<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f4aa714ec3de7b8f4096e4808dd03fce = L.rectangle(
+                [[34.550000000000004, 36.300000000000004], [34.65, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd9841", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f4aa714ec3de7b8f4096e4808dd03fce.bindTooltip(
+                `<div>
+                     cell 15_12<br>mean risk 0.0080<br>actual fire days 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d75294636a8ae73409b3f5764a87cea5 = L.rectangle(
+                [[34.550000000000004, 36.400000000000006], [34.65, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd8c3c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d75294636a8ae73409b3f5764a87cea5.bindTooltip(
+                `<div>
+                     cell 15_13<br>mean risk 0.0084<br>actual fire days 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_412a5f3014609523b65a8731bfd40d02 = L.rectangle(
+                [[34.550000000000004, 36.5], [34.65, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd7836", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_412a5f3014609523b65a8731bfd40d02.bindTooltip(
+                `<div>
+                     cell 15_14<br>mean risk 0.0087<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2e512ab623bb6f92b04dc05ec6ee095b = L.rectangle(
+                [[34.550000000000004, 35.300000000000004], [34.65, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2e512ab623bb6f92b04dc05ec6ee095b.bindTooltip(
+                `<div>
+                     cell 15_2<br>mean risk 0.0039<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1e564ce966698d2b18b548db8c7ee46f = L.rectangle(
+                [[34.550000000000004, 35.400000000000006], [34.65, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1e564ce966698d2b18b548db8c7ee46f.bindTooltip(
+                `<div>
+                     cell 15_3<br>mean risk 0.0039<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_05441d83c79aedca7fb45b9dc851a369 = L.rectangle(
+                [[34.550000000000004, 35.5], [34.65, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_05441d83c79aedca7fb45b9dc851a369.bindTooltip(
+                `<div>
+                     cell 15_4<br>mean risk 0.0039<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ec3e227790695c11225071e147ebb555 = L.rectangle(
+                [[34.550000000000004, 35.6], [34.65, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffec9", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ec3e227790695c11225071e147ebb555.bindTooltip(
+                `<div>
+                     cell 15_5<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1f6c7cd6a2ab2fe0e5ebd8bfeddec802 = L.rectangle(
+                [[34.550000000000004, 35.7], [34.65, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1f6c7cd6a2ab2fe0e5ebd8bfeddec802.bindTooltip(
+                `<div>
+                     cell 15_6<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_30c3e7f8a65f369d0616186ed96d99d3 = L.rectangle(
+                [[34.550000000000004, 35.800000000000004], [34.65, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff7b9", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_30c3e7f8a65f369d0616186ed96d99d3.bindTooltip(
+                `<div>
+                     cell 15_7<br>mean risk 0.0044<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ff28c75fde07eefc773470cd741e1bac = L.rectangle(
+                [[34.550000000000004, 35.900000000000006], [34.65, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feb953", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ff28c75fde07eefc773470cd741e1bac.bindTooltip(
+                `<div>
+                     cell 15_8<br>mean risk 0.0071<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d851abee21491b67ee4cb390d9feb8eb = L.rectangle(
+                [[34.550000000000004, 36.0], [34.65, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#800026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d851abee21491b67ee4cb390d9feb8eb.bindTooltip(
+                `<div>
+                     cell 15_9<br>mean risk 0.0134<br>actual fire days 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_505cf02a9ca0875818b1c866de599e64 = L.rectangle(
+                [[34.650000000000006, 36.1], [34.75, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe691", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_505cf02a9ca0875818b1c866de599e64.bindTooltip(
+                `<div>
+                     cell 16_10<br>mean risk 0.0054<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d4e8867369c78e4ba094ec7092e60246 = L.rectangle(
+                [[34.650000000000006, 36.2], [34.75, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed36f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d4e8867369c78e4ba094ec7092e60246.bindTooltip(
+                `<div>
+                     cell 16_11<br>mean risk 0.0064<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ba46ccae7379d0acaaf2c7472e1ea9ce = L.rectangle(
+                [[34.650000000000006, 36.300000000000004], [34.75, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fecb67", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ba46ccae7379d0acaaf2c7472e1ea9ce.bindTooltip(
+                `<div>
+                     cell 16_12<br>mean risk 0.0065<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_10f91b962c700b64ffc9e6f84d1a90c0 = L.rectangle(
+                [[34.650000000000006, 36.400000000000006], [34.75, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed774", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_10f91b962c700b64ffc9e6f84d1a90c0.bindTooltip(
+                `<div>
+                     cell 16_13<br>mean risk 0.0062<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9a3389190aceb7d68f14e1b2847eeb82 = L.rectangle(
+                [[34.650000000000006, 36.5], [34.75, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe794", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9a3389190aceb7d68f14e1b2847eeb82.bindTooltip(
+                `<div>
+                     cell 16_14<br>mean risk 0.0054<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_cfd30ff8cbad30fa79004be58bf0920d = L.rectangle(
+                [[34.650000000000006, 35.300000000000004], [34.75, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_cfd30ff8cbad30fa79004be58bf0920d.bindTooltip(
+                `<div>
+                     cell 16_2<br>mean risk 0.0039<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_36eebadfb30bbc58e3efd96353368ea2 = L.rectangle(
+                [[34.650000000000006, 35.400000000000006], [34.75, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_36eebadfb30bbc58e3efd96353368ea2.bindTooltip(
+                `<div>
+                     cell 16_3<br>mean risk 0.0039<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_cef22c26fa1ff053fd52d92f50ca4612 = L.rectangle(
+                [[34.650000000000006, 35.5], [34.75, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffffcc", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_cef22c26fa1ff053fd52d92f50ca4612.bindTooltip(
+                `<div>
+                     cell 16_4<br>mean risk 0.0039<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d073384ad1a511757deaa4d78d59ada1 = L.rectangle(
+                [[34.650000000000006, 35.6], [34.75, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffec9", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d073384ad1a511757deaa4d78d59ada1.bindTooltip(
+                `<div>
+                     cell 16_5<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_509feee506d5d0d9e2d5b14245451665 = L.rectangle(
+                [[34.650000000000006, 35.7], [34.75, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_509feee506d5d0d9e2d5b14245451665.bindTooltip(
+                `<div>
+                     cell 16_6<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8e398df3765922943befa08aa62bb876 = L.rectangle(
+                [[34.650000000000006, 35.800000000000004], [34.75, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff7b9", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8e398df3765922943befa08aa62bb876.bindTooltip(
+                `<div>
+                     cell 16_7<br>mean risk 0.0044<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ee9bdc47e6402e9ad8577f9e9a578333 = L.rectangle(
+                [[34.650000000000006, 35.900000000000006], [34.75, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed774", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ee9bdc47e6402e9ad8577f9e9a578333.bindTooltip(
+                `<div>
+                     cell 16_8<br>mean risk 0.0062<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_85a967db2e361d9edb7297a2769cc2b5 = L.rectangle(
+                [[34.650000000000006, 36.0], [34.75, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffea99", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_85a967db2e361d9edb7297a2769cc2b5.bindTooltip(
+                `<div>
+                     cell 16_9<br>mean risk 0.0052<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6e3ff747ebdcf3fe3421990269d7a505 = L.rectangle(
+                [[33.150000000000006, 35.1], [33.25, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeb9c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6e3ff747ebdcf3fe3421990269d7a505.bindTooltip(
+                `<div>
+                     cell 1_0<br>mean risk 0.0052<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_371037f0d892e3af412095649c18f296 = L.rectangle(
+                [[33.150000000000006, 35.2], [33.25, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea044", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_371037f0d892e3af412095649c18f296.bindTooltip(
+                `<div>
+                     cell 1_1<br>mean risk 0.0078<br>actual fire days 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ef7690ed6b26d6be4c5c9e3126110238 = L.rectangle(
+                [[33.150000000000006, 36.1], [33.25, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ef7690ed6b26d6be4c5c9e3126110238.bindTooltip(
+                `<div>
+                     cell 1_10<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_42f63dd5f63379c5adb8bbb96ad282b5 = L.rectangle(
+                [[33.150000000000006, 36.2], [33.25, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_42f63dd5f63379c5adb8bbb96ad282b5.bindTooltip(
+                `<div>
+                     cell 1_11<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0375dc8256c6a73ff4b910e0e7362355 = L.rectangle(
+                [[33.150000000000006, 36.300000000000004], [33.25, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_0375dc8256c6a73ff4b910e0e7362355.bindTooltip(
+                `<div>
+                     cell 1_12<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f522fbfe935af5e1dab1ad4216647fec = L.rectangle(
+                [[33.150000000000006, 36.400000000000006], [33.25, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f522fbfe935af5e1dab1ad4216647fec.bindTooltip(
+                `<div>
+                     cell 1_13<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_589c57e3700038107bdb2514737b81a5 = L.rectangle(
+                [[33.150000000000006, 36.5], [33.25, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_589c57e3700038107bdb2514737b81a5.bindTooltip(
+                `<div>
+                     cell 1_14<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_faad4459c117a593849a1b4546a4fc0d = L.rectangle(
+                [[33.150000000000006, 35.300000000000004], [33.25, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fb4b29", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_faad4459c117a593849a1b4546a4fc0d.bindTooltip(
+                `<div>
+                     cell 1_2<br>mean risk 0.0095<br>actual fire days 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0f2a918efbd5c7dbe7c185c9e8b58b71 = L.rectangle(
+                [[33.150000000000006, 35.400000000000006], [33.25, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f23924", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_0f2a918efbd5c7dbe7c185c9e8b58b71.bindTooltip(
+                `<div>
+                     cell 1_3<br>mean risk 0.0099<br>actual fire days 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_30f88cb6d3edbeb7417f0e68f6a147bb = L.rectangle(
+                [[33.150000000000006, 35.5], [33.25, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a20026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_30f88cb6d3edbeb7417f0e68f6a147bb.bindTooltip(
+                `<div>
+                     cell 1_4<br>mean risk 0.0122<br>actual fire days 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9552e8d9d7c2fe89357be711adff5b96 = L.rectangle(
+                [[33.150000000000006, 35.6], [33.25, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd7636", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9552e8d9d7c2fe89357be711adff5b96.bindTooltip(
+                `<div>
+                     cell 1_5<br>mean risk 0.0088<br>actual fire days 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0d92cf8ff5890927b1d7ca7f53a6b4df = L.rectangle(
+                [[33.150000000000006, 35.7], [33.25, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feac49", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_0d92cf8ff5890927b1d7ca7f53a6b4df.bindTooltip(
+                `<div>
+                     cell 1_6<br>mean risk 0.0074<br>actual fire days 10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_5ad7f4e8646b6a310ba669714d0a9cde = L.rectangle(
+                [[33.150000000000006, 35.800000000000004], [33.25, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fec662", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_5ad7f4e8646b6a310ba669714d0a9cde.bindTooltip(
+                `<div>
+                     cell 1_7<br>mean risk 0.0067<br>actual fire days 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4f7c4a2d3b54cb769d8498663e9995c3 = L.rectangle(
+                [[33.150000000000006, 35.900000000000006], [33.25, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe48c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4f7c4a2d3b54cb769d8498663e9995c3.bindTooltip(
+                `<div>
+                     cell 1_8<br>mean risk 0.0056<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_45cfd0f01316acab454511aa2203664c = L.rectangle(
+                [[33.150000000000006, 36.0], [33.25, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_45cfd0f01316acab454511aa2203664c.bindTooltip(
+                `<div>
+                     cell 1_9<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9f9aeb7af3a074ae45f1d166e1737e77 = L.rectangle(
+                [[33.25, 35.1], [33.349999999999994, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffcc4", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9f9aeb7af3a074ae45f1d166e1737e77.bindTooltip(
+                `<div>
+                     cell 2_0<br>mean risk 0.0041<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_63b3d61788b6c40466a6c750a415ec33 = L.rectangle(
+                [[33.25, 35.2], [33.349999999999994, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc4d2a", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_63b3d61788b6c40466a6c750a415ec33.bindTooltip(
+                `<div>
+                     cell 2_1<br>mean risk 0.0095<br>actual fire days 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fb203d73dfa994e93cd209e27b928bd0 = L.rectangle(
+                [[33.25, 36.1], [33.349999999999994, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeda1", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fb203d73dfa994e93cd209e27b928bd0.bindTooltip(
+                `<div>
+                     cell 2_10<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_de459d3d47fb9726d75acfda08e47bf9 = L.rectangle(
+                [[33.25, 36.2], [33.349999999999994, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffea9b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_de459d3d47fb9726d75acfda08e47bf9.bindTooltip(
+                `<div>
+                     cell 2_11<br>mean risk 0.0052<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6b99f02574d6b26bc285c9daf649dfdd = L.rectangle(
+                [[33.25, 36.300000000000004], [33.349999999999994, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc6c33", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6b99f02574d6b26bc285c9daf649dfdd.bindTooltip(
+                `<div>
+                     cell 2_12<br>mean risk 0.0089<br>actual fire days 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_25d41bafa3b1e5fa3516bdba96288db4 = L.rectangle(
+                [[33.25, 36.400000000000006], [33.349999999999994, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed774", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_25d41bafa3b1e5fa3516bdba96288db4.bindTooltip(
+                `<div>
+                     cell 2_13<br>mean risk 0.0062<br>actual fire days 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9e34ae1e1ecc3845ce4a55eced7704c5 = L.rectangle(
+                [[33.25, 36.5], [33.349999999999994, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9e34ae1e1ecc3845ce4a55eced7704c5.bindTooltip(
+                `<div>
+                     cell 2_14<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1a70597c15e93ea791f4e33cc8ccdd71 = L.rectangle(
+                [[33.25, 35.300000000000004], [33.349999999999994, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c30424", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1a70597c15e93ea791f4e33cc8ccdd71.bindTooltip(
+                `<div>
+                     cell 2_2<br>mean risk 0.0115<br>actual fire days 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_bf485ddf4345067aa7fc6c78e28ed1b3 = L.rectangle(
+                [[33.25, 35.400000000000006], [33.349999999999994, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#910026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_bf485ddf4345067aa7fc6c78e28ed1b3.bindTooltip(
+                `<div>
+                     cell 2_3<br>mean risk 0.0125<br>actual fire days 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_3f02206b02987898d3153d1112b5981f = L.rectangle(
+                [[33.25, 35.5], [33.349999999999994, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#860026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_3f02206b02987898d3153d1112b5981f.bindTooltip(
+                `<div>
+                     cell 2_4<br>mean risk 0.0127<br>actual fire days 36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fb08fbe607608a0de50942dca96efcad = L.rectangle(
+                [[33.25, 35.6], [33.349999999999994, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a10026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fb08fbe607608a0de50942dca96efcad.bindTooltip(
+                `<div>
+                     cell 2_5<br>mean risk 0.0122<br>actual fire days 32
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c79d1aa1e769809b0c82b826b7117294 = L.rectangle(
+                [[33.25, 35.7], [33.349999999999994, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd933f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c79d1aa1e769809b0c82b826b7117294.bindTooltip(
+                `<div>
+                     cell 2_6<br>mean risk 0.0082<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4b80591789cd3e447155c690e443a17a = L.rectangle(
+                [[33.25, 35.800000000000004], [33.349999999999994, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe998", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4b80591789cd3e447155c690e443a17a.bindTooltip(
+                `<div>
+                     cell 2_7<br>mean risk 0.0052<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_07db296cbf7db30e784b863e8dc202ef = L.rectangle(
+                [[33.25, 35.900000000000006], [33.349999999999994, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_07db296cbf7db30e784b863e8dc202ef.bindTooltip(
+                `<div>
+                     cell 2_8<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2eca57206fb531bc3ec8652626e20880 = L.rectangle(
+                [[33.25, 36.0], [33.349999999999994, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeb9c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2eca57206fb531bc3ec8652626e20880.bindTooltip(
+                `<div>
+                     cell 2_9<br>mean risk 0.0052<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_68d6960475aad236bff217c5b3f21e3c = L.rectangle(
+                [[33.35, 35.1], [33.449999999999996, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffcc5", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_68d6960475aad236bff217c5b3f21e3c.bindTooltip(
+                `<div>
+                     cell 3_0<br>mean risk 0.0041<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c2d3069e28ce1db761dfabfa0c17e541 = L.rectangle(
+                [[33.35, 35.2], [33.449999999999996, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc6832", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c2d3069e28ce1db761dfabfa0c17e541.bindTooltip(
+                `<div>
+                     cell 3_1<br>mean risk 0.0090<br>actual fire days 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_90f0cc403180ff65dfc4292738c9e39d = L.rectangle(
+                [[33.35, 36.1], [33.449999999999996, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedb7a", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_90f0cc403180ff65dfc4292738c9e39d.bindTooltip(
+                `<div>
+                     cell 3_10<br>mean risk 0.0061<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8bafd1909a36d033f665c8ef758d3c22 = L.rectangle(
+                [[33.35, 36.2], [33.449999999999996, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffea99", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8bafd1909a36d033f665c8ef758d3c22.bindTooltip(
+                `<div>
+                     cell 3_11<br>mean risk 0.0052<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ce72b6b9d217161f5606899f5a691ea5 = L.rectangle(
+                [[33.35, 36.300000000000004], [33.449999999999996, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee288", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ce72b6b9d217161f5606899f5a691ea5.bindTooltip(
+                `<div>
+                     cell 3_12<br>mean risk 0.0057<br>actual fire days 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d5823760ae8895cc7cfc039ca0b95a1f = L.rectangle(
+                [[33.35, 36.400000000000006], [33.449999999999996, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0a7", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d5823760ae8895cc7cfc039ca0b95a1f.bindTooltip(
+                `<div>
+                     cell 3_13<br>mean risk 0.0049<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e31e820022c79c3852d2e5ce52792a63 = L.rectangle(
+                [[33.35, 36.5], [33.449999999999996, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e31e820022c79c3852d2e5ce52792a63.bindTooltip(
+                `<div>
+                     cell 3_14<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e65642dfd3863c243e34b3bbb7081a1c = L.rectangle(
+                [[33.35, 35.300000000000004], [33.449999999999996, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b40026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e65642dfd3863c243e34b3bbb7081a1c.bindTooltip(
+                `<div>
+                     cell 3_2<br>mean risk 0.0119<br>actual fire days 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_512514f3556faf29e7d6ee59935e74c5 = L.rectangle(
+                [[33.35, 35.400000000000006], [33.449999999999996, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#800026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_512514f3556faf29e7d6ee59935e74c5.bindTooltip(
+                `<div>
+                     cell 3_3<br>mean risk 0.0133<br>actual fire days 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_14fd3f3b8f300c6254fff8b988d0a61e = L.rectangle(
+                [[33.35, 35.5], [33.449999999999996, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a60026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_14fd3f3b8f300c6254fff8b988d0a61e.bindTooltip(
+                `<div>
+                     cell 3_4<br>mean risk 0.0121<br>actual fire days 29
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_03db2dffdf5f3363acc08995cf5a1c00 = L.rectangle(
+                [[33.35, 35.6], [33.449999999999996, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd953f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_03db2dffdf5f3363acc08995cf5a1c00.bindTooltip(
+                `<div>
+                     cell 3_5<br>mean risk 0.0081<br>actual fire days 9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7f6c0fca701f050bca1277591e5a092e = L.rectangle(
+                [[33.35, 35.7], [33.449999999999996, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feba55", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_7f6c0fca701f050bca1277591e5a092e.bindTooltip(
+                `<div>
+                     cell 3_6<br>mean risk 0.0070<br>actual fire days 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1e70f312550a163819b10afccc6a3708 = L.rectangle(
+                [[33.35, 35.800000000000004], [33.449999999999996, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeda0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1e70f312550a163819b10afccc6a3708.bindTooltip(
+                `<div>
+                     cell 3_7<br>mean risk 0.0051<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_510342df97d1b267ea9466bfa7d50771 = L.rectangle(
+                [[33.35, 35.900000000000006], [33.449999999999996, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_510342df97d1b267ea9466bfa7d50771.bindTooltip(
+                `<div>
+                     cell 3_8<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fb1c094811651f3c86195b8747293971 = L.rectangle(
+                [[33.35, 36.0], [33.449999999999996, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fb1c094811651f3c86195b8747293971.bindTooltip(
+                `<div>
+                     cell 3_9<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_72ef014bc03b0588dfcac6e3fbebb9b1 = L.rectangle(
+                [[33.45, 35.1], [33.55, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffdc8", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_72ef014bc03b0588dfcac6e3fbebb9b1.bindTooltip(
+                `<div>
+                     cell 4_0<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_78e186fcc0e9b51040820a612cffb1ac = L.rectangle(
+                [[33.45, 35.2], [33.55, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffcc4", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_78e186fcc0e9b51040820a612cffb1ac.bindTooltip(
+                `<div>
+                     cell 4_1<br>mean risk 0.0041<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9838b3dddd6152d9f6ed412740825ce8 = L.rectangle(
+                [[33.45, 36.1], [33.55, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee288", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9838b3dddd6152d9f6ed412740825ce8.bindTooltip(
+                `<div>
+                     cell 4_10<br>mean risk 0.0057<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1c5d1ad892173246090e1d4c9bc4be2b = L.rectangle(
+                [[33.45, 36.2], [33.55, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee288", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1c5d1ad892173246090e1d4c9bc4be2b.bindTooltip(
+                `<div>
+                     cell 4_11<br>mean risk 0.0057<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fd0b6b49632c38aba1e43e60707b4288 = L.rectangle(
+                [[33.45, 36.300000000000004], [33.55, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffefa4", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fd0b6b49632c38aba1e43e60707b4288.bindTooltip(
+                `<div>
+                     cell 4_12<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_aa9ec0d5a12af60d086e8ac2346c752c = L.rectangle(
+                [[33.45, 36.400000000000006], [33.55, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_aa9ec0d5a12af60d086e8ac2346c752c.bindTooltip(
+                `<div>
+                     cell 4_13<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a43cc8b2603a209be1ac094c4c0dfd9e = L.rectangle(
+                [[33.45, 36.5], [33.55, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_a43cc8b2603a209be1ac094c4c0dfd9e.bindTooltip(
+                `<div>
+                     cell 4_14<br>mean risk 0.0048<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_25e4326b12f7647ac08566163cb845af = L.rectangle(
+                [[33.45, 35.300000000000004], [33.55, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c10325", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_25e4326b12f7647ac08566163cb845af.bindTooltip(
+                `<div>
+                     cell 4_2<br>mean risk 0.0116<br>actual fire days 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_91ef0b3c3d76388ffe10ab018cf9a44e = L.rectangle(
+                [[33.45, 35.400000000000006], [33.55, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e7231e", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_91ef0b3c3d76388ffe10ab018cf9a44e.bindTooltip(
+                `<div>
+                     cell 4_3<br>mean risk 0.0104<br>actual fire days 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ae2edf75b38fdf5b219a9327885a9875 = L.rectangle(
+                [[33.45, 35.5], [33.55, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd7435", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ae2edf75b38fdf5b219a9327885a9875.bindTooltip(
+                `<div>
+                     cell 4_4<br>mean risk 0.0088<br>actual fire days 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d4e4e01440a23897db808753dbe11a75 = L.rectangle(
+                [[33.45, 35.6], [33.55, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fecf6b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d4e4e01440a23897db808753dbe11a75.bindTooltip(
+                `<div>
+                     cell 4_5<br>mean risk 0.0064<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1b93b804b9c8aed904e6cbdfed438802 = L.rectangle(
+                [[33.45, 35.7], [33.55, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe793", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1b93b804b9c8aed904e6cbdfed438802.bindTooltip(
+                `<div>
+                     cell 4_6<br>mean risk 0.0054<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a9bfde774131af8b9ef46d8107954773 = L.rectangle(
+                [[33.45, 35.800000000000004], [33.55, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee187", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_a9bfde774131af8b9ef46d8107954773.bindTooltip(
+                `<div>
+                     cell 4_7<br>mean risk 0.0057<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a9d9bc5be4edd08b1cac8e74a2d958db = L.rectangle(
+                [[33.45, 35.900000000000006], [33.55, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff2ac", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_a9d9bc5be4edd08b1cac8e74a2d958db.bindTooltip(
+                `<div>
+                     cell 4_8<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_463fda8f7c841c14cf8dac5890748d9f = L.rectangle(
+                [[33.45, 36.0], [33.55, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffefa5", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_463fda8f7c841c14cf8dac5890748d9f.bindTooltip(
+                `<div>
+                     cell 4_9<br>mean risk 0.0049<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_005b4ea83adcf1e22b6d1ccdddc3d539 = L.rectangle(
+                [[33.550000000000004, 35.1], [33.65, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_005b4ea83adcf1e22b6d1ccdddc3d539.bindTooltip(
+                `<div>
+                     cell 5_0<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9746c0466c5474b180116c2b9c6915d0 = L.rectangle(
+                [[33.550000000000004, 35.2], [33.65, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9746c0466c5474b180116c2b9c6915d0.bindTooltip(
+                `<div>
+                     cell 5_1<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_347f7122ea9cbb1afbcbf00f23258851 = L.rectangle(
+                [[33.550000000000004, 36.1], [33.65, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe997", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_347f7122ea9cbb1afbcbf00f23258851.bindTooltip(
+                `<div>
+                     cell 5_10<br>mean risk 0.0053<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f6efa0a26f156d6b632c3d6f157e4740 = L.rectangle(
+                [[33.550000000000004, 36.2], [33.65, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffec9d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f6efa0a26f156d6b632c3d6f157e4740.bindTooltip(
+                `<div>
+                     cell 5_11<br>mean risk 0.0051<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_43c553021e1bce9be112dc2b01bb9850 = L.rectangle(
+                [[33.550000000000004, 36.300000000000004], [33.65, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffefa4", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_43c553021e1bce9be112dc2b01bb9850.bindTooltip(
+                `<div>
+                     cell 5_12<br>mean risk 0.0049<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_5d34ebe6343c0df62dc0f8a31f691892 = L.rectangle(
+                [[33.550000000000004, 36.400000000000006], [33.65, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedd7f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_5d34ebe6343c0df62dc0f8a31f691892.bindTooltip(
+                `<div>
+                     cell 5_13<br>mean risk 0.0059<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_148649d27ca1b8c8cafc58a4ec47850c = L.rectangle(
+                [[33.550000000000004, 36.5], [33.65, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#800026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_148649d27ca1b8c8cafc58a4ec47850c.bindTooltip(
+                `<div>
+                     cell 5_14<br>mean risk 0.0136<br>actual fire days 36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7a43edb5f0ce62790c6f6005e1d85bf8 = L.rectangle(
+                [[33.550000000000004, 35.300000000000004], [33.65, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feb44e", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_7a43edb5f0ce62790c6f6005e1d85bf8.bindTooltip(
+                `<div>
+                     cell 5_2<br>mean risk 0.0072<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ca6e9aa669389afbe71cf6d25353a3c8 = L.rectangle(
+                [[33.550000000000004, 35.400000000000006], [33.65, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bd0026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ca6e9aa669389afbe71cf6d25353a3c8.bindTooltip(
+                `<div>
+                     cell 5_3<br>mean risk 0.0117<br>actual fire days 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8e1a2c3f33772638d9c014570e2ec604 = L.rectangle(
+                [[33.550000000000004, 35.5], [33.65, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc4d2a", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8e1a2c3f33772638d9c014570e2ec604.bindTooltip(
+                `<div>
+                     cell 5_4<br>mean risk 0.0095<br>actual fire days 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9171dca3af9711e3a10ca0fe4bd37a05 = L.rectangle(
+                [[33.550000000000004, 35.6], [33.65, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feba55", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9171dca3af9711e3a10ca0fe4bd37a05.bindTooltip(
+                `<div>
+                     cell 5_5<br>mean risk 0.0070<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6219fe77a019c9a9a9e17b99a0adf4f0 = L.rectangle(
+                [[33.550000000000004, 35.7], [33.65, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fec05b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6219fe77a019c9a9a9e17b99a0adf4f0.bindTooltip(
+                `<div>
+                     cell 5_6<br>mean risk 0.0069<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_33fc650638b2a27a7790775d5a4d7967 = L.rectangle(
+                [[33.550000000000004, 35.800000000000004], [33.65, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee38b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_33fc650638b2a27a7790775d5a4d7967.bindTooltip(
+                `<div>
+                     cell 5_7<br>mean risk 0.0056<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e46416b653aa76dec5e6f17d2d95ba64 = L.rectangle(
+                [[33.550000000000004, 35.900000000000006], [33.65, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffefa5", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_e46416b653aa76dec5e6f17d2d95ba64.bindTooltip(
+                `<div>
+                     cell 5_8<br>mean risk 0.0049<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ede8d64530156dd9cf94966e463450d1 = L.rectangle(
+                [[33.550000000000004, 36.0], [33.65, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1ab", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ede8d64530156dd9cf94966e463450d1.bindTooltip(
+                `<div>
+                     cell 5_9<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4159f58dbd29cebb206293fdfdbc13d3 = L.rectangle(
+                [[33.650000000000006, 35.1], [33.75, 35.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4159f58dbd29cebb206293fdfdbc13d3.bindTooltip(
+                `<div>
+                     cell 6_0<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_59176738fab3297aacaaccfb5ee4374e = L.rectangle(
+                [[33.650000000000006, 35.2], [33.75, 35.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffecb", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_59176738fab3297aacaaccfb5ee4374e.bindTooltip(
+                `<div>
+                     cell 6_1<br>mean risk 0.0040<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9950f463b2ce0d7539ffa2ec9ee36e4e = L.rectangle(
+                [[33.650000000000006, 36.1], [33.75, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff2ac", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9950f463b2ce0d7539ffa2ec9ee36e4e.bindTooltip(
+                `<div>
+                     cell 6_10<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a0aeab94eb5c963c332e569407dd95a3 = L.rectangle(
+                [[33.650000000000006, 36.2], [33.75, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff2ac", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_a0aeab94eb5c963c332e569407dd95a3.bindTooltip(
+                `<div>
+                     cell 6_11<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_24abe56aed17e40c917366a63f1a98e2 = L.rectangle(
+                [[33.650000000000006, 36.300000000000004], [33.75, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffea99", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_24abe56aed17e40c917366a63f1a98e2.bindTooltip(
+                `<div>
+                     cell 6_12<br>mean risk 0.0052<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_10b4be9cfab0d72d05933ec10b39a1b0 = L.rectangle(
+                [[33.650000000000006, 36.400000000000006], [33.75, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_10b4be9cfab0d72d05933ec10b39a1b0.bindTooltip(
+                `<div>
+                     cell 6_13<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_80205b1e9242e1f99e5e2880fb71714b = L.rectangle(
+                [[33.650000000000006, 36.5], [33.75, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedb7b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_80205b1e9242e1f99e5e2880fb71714b.bindTooltip(
+                `<div>
+                     cell 6_14<br>mean risk 0.0060<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_21abbf34cd01ad2aecefa3810750497e = L.rectangle(
+                [[33.650000000000006, 35.300000000000004], [33.75, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedc7c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_21abbf34cd01ad2aecefa3810750497e.bindTooltip(
+                `<div>
+                     cell 6_2<br>mean risk 0.0060<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0f72bde663ebfb04788f4837e807ef38 = L.rectangle(
+                [[33.650000000000006, 35.400000000000006], [33.75, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd9d43", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_0f72bde663ebfb04788f4837e807ef38.bindTooltip(
+                `<div>
+                     cell 6_3<br>mean risk 0.0079<br>actual fire days 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c213823ab442c4bdc9ec09828db4e814 = L.rectangle(
+                [[33.650000000000006, 35.5], [33.75, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f74327", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c213823ab442c4bdc9ec09828db4e814.bindTooltip(
+                `<div>
+                     cell 6_4<br>mean risk 0.0097<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_13cf61842f7b18fe7482112dd97bb918 = L.rectangle(
+                [[33.650000000000006, 35.6], [33.75, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd9640", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_13cf61842f7b18fe7482112dd97bb918.bindTooltip(
+                `<div>
+                     cell 6_5<br>mean risk 0.0081<br>actual fire days 9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_33eda628325dd7b2c751551b805888d3 = L.rectangle(
+                [[33.650000000000006, 35.7], [33.75, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedf83", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_33eda628325dd7b2c751551b805888d3.bindTooltip(
+                `<div>
+                     cell 6_6<br>mean risk 0.0058<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_70972353ff4e9900b3ed6071e4ee9c7f = L.rectangle(
+                [[33.650000000000006, 35.800000000000004], [33.75, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#800026", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_70972353ff4e9900b3ed6071e4ee9c7f.bindTooltip(
+                `<div>
+                     cell 6_7<br>mean risk 0.0137<br>actual fire days 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_72254668acb72521b6e14f53152c5635 = L.rectangle(
+                [[33.650000000000006, 35.900000000000006], [33.75, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd9640", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_72254668acb72521b6e14f53152c5635.bindTooltip(
+                `<div>
+                     cell 6_8<br>mean risk 0.0081<br>actual fire days 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6b5ab4678168f3ccb220f07ee86c410f = L.rectangle(
+                [[33.650000000000006, 36.0], [33.75, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff2ac", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6b5ab4678168f3ccb220f07ee86c410f.bindTooltip(
+                `<div>
+                     cell 6_9<br>mean risk 0.0048<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f3ec0f1c5dd490455da956e26dc59491 = L.rectangle(
+                [[33.75, 36.1], [33.849999999999994, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeea3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f3ec0f1c5dd490455da956e26dc59491.bindTooltip(
+                `<div>
+                     cell 7_10<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4d03952cf9cb5d0e18e29e696c5cb801 = L.rectangle(
+                [[33.75, 36.2], [33.849999999999994, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3af", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4d03952cf9cb5d0e18e29e696c5cb801.bindTooltip(
+                `<div>
+                     cell 7_11<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1a84e2e54ef8ed017872c935b7c8790c = L.rectangle(
+                [[33.75, 36.300000000000004], [33.849999999999994, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1a84e2e54ef8ed017872c935b7c8790c.bindTooltip(
+                `<div>
+                     cell 7_12<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0825f45e0314800bb5842bebafcfcfff = L.rectangle(
+                [[33.75, 36.400000000000006], [33.849999999999994, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff6b6", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_0825f45e0314800bb5842bebafcfcfff.bindTooltip(
+                `<div>
+                     cell 7_13<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7a1a6542284e93578653ab0eae939423 = L.rectangle(
+                [[33.75, 36.5], [33.849999999999994, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff6b6", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_7a1a6542284e93578653ab0eae939423.bindTooltip(
+                `<div>
+                     cell 7_14<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c19de1acb0cc202bf3a056a8f8d2e0cf = L.rectangle(
+                [[33.75, 35.300000000000004], [33.849999999999994, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_c19de1acb0cc202bf3a056a8f8d2e0cf.bindTooltip(
+                `<div>
+                     cell 7_2<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_245e27f4f222452ef2ecd823b53b90b2 = L.rectangle(
+                [[33.75, 35.400000000000006], [33.849999999999994, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe691", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_245e27f4f222452ef2ecd823b53b90b2.bindTooltip(
+                `<div>
+                     cell 7_3<br>mean risk 0.0054<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_76f6ec98da86a79621a1fa041444c405 = L.rectangle(
+                [[33.75, 35.5], [33.849999999999994, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fea747", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_76f6ec98da86a79621a1fa041444c405.bindTooltip(
+                `<div>
+                     cell 7_4<br>mean risk 0.0076<br>actual fire days 9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8a05d137ef0f89918579c29d14a26dc0 = L.rectangle(
+                [[33.75, 35.6], [33.849999999999994, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd8038", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8a05d137ef0f89918579c29d14a26dc0.bindTooltip(
+                `<div>
+                     cell 7_5<br>mean risk 0.0086<br>actual fire days 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2469bdded6e256bd108192759e3278ad = L.rectangle(
+                [[33.75, 35.7], [33.849999999999994, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedb7a", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2469bdded6e256bd108192759e3278ad.bindTooltip(
+                `<div>
+                     cell 7_6<br>mean risk 0.0060<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f19b287530d820e7b4807ab0c397dfdb = L.rectangle(
+                [[33.75, 35.800000000000004], [33.849999999999994, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ea2920", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f19b287530d820e7b4807ab0c397dfdb.bindTooltip(
+                `<div>
+                     cell 7_7<br>mean risk 0.0103<br>actual fire days 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_36125979683bbf25497f20e8762e115b = L.rectangle(
+                [[33.75, 35.900000000000006], [33.849999999999994, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ed2e21", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_36125979683bbf25497f20e8762e115b.bindTooltip(
+                `<div>
+                     cell 7_8<br>mean risk 0.0101<br>actual fire days 19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b110bcb1eeff33f32bb09263f3a7a05e = L.rectangle(
+                [[33.75, 36.0], [33.849999999999994, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeea3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_b110bcb1eeff33f32bb09263f3a7a05e.bindTooltip(
+                `<div>
+                     cell 7_9<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4e8124d60210ad20d3e8fe9076386f05 = L.rectangle(
+                [[33.85, 36.1], [33.949999999999996, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee289", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4e8124d60210ad20d3e8fe9076386f05.bindTooltip(
+                `<div>
+                     cell 8_10<br>mean risk 0.0057<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_527de34e3b35fad53e586a3ae97f9e4d = L.rectangle(
+                [[33.85, 36.2], [33.949999999999996, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3af", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_527de34e3b35fad53e586a3ae97f9e4d.bindTooltip(
+                `<div>
+                     cell 8_11<br>mean risk 0.0047<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8760038e8b801694e4c0de293a5e45f5 = L.rectangle(
+                [[33.85, 36.300000000000004], [33.949999999999996, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff4b0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8760038e8b801694e4c0de293a5e45f5.bindTooltip(
+                `<div>
+                     cell 8_12<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_019a1d5bee0af9888cbebe3dccffaf72 = L.rectangle(
+                [[33.85, 36.400000000000006], [33.949999999999996, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff6b6", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_019a1d5bee0af9888cbebe3dccffaf72.bindTooltip(
+                `<div>
+                     cell 8_13<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f7531fcfc6b726808046265dfcedec0a = L.rectangle(
+                [[33.85, 36.5], [33.949999999999996, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff6b6", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_f7531fcfc6b726808046265dfcedec0a.bindTooltip(
+                `<div>
+                     cell 8_14<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_77c2786cd18983b27a2b8e07bb9dac8e = L.rectangle(
+                [[33.85, 35.300000000000004], [33.949999999999996, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_77c2786cd18983b27a2b8e07bb9dac8e.bindTooltip(
+                `<div>
+                     cell 8_2<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4bc0c6ab9e9ca14ef4da782c01c62f5a = L.rectangle(
+                [[33.85, 35.400000000000006], [33.949999999999996, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff5b3", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_4bc0c6ab9e9ca14ef4da782c01c62f5a.bindTooltip(
+                `<div>
+                     cell 8_3<br>mean risk 0.0046<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d94ec48551f82fc01d89a2e9665e15b8 = L.rectangle(
+                [[33.85, 35.5], [33.949999999999996, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee187", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d94ec48551f82fc01d89a2e9665e15b8.bindTooltip(
+                `<div>
+                     cell 8_4<br>mean risk 0.0057<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_bf7bcdc12c3ace132a1b4afb131a42d4 = L.rectangle(
+                [[33.85, 35.6], [33.949999999999996, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedc7c", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_bf7bcdc12c3ace132a1b4afb131a42d4.bindTooltip(
+                `<div>
+                     cell 8_5<br>mean risk 0.0060<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d54b23b1fed36619ec894d893aee0847 = L.rectangle(
+                [[33.85, 35.7], [33.949999999999996, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fec15d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_d54b23b1fed36619ec894d893aee0847.bindTooltip(
+                `<div>
+                     cell 8_6<br>mean risk 0.0068<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_35247583dd5a311f7645ffdc0b70ace1 = L.rectangle(
+                [[33.85, 35.800000000000004], [33.949999999999996, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fec662", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_35247583dd5a311f7645ffdc0b70ace1.bindTooltip(
+                `<div>
+                     cell 8_7<br>mean risk 0.0067<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_052f99426ff892aeeb401b4341b1fda1 = L.rectangle(
+                [[33.85, 35.900000000000006], [33.949999999999996, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe48d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_052f99426ff892aeeb401b4341b1fda1.bindTooltip(
+                `<div>
+                     cell 8_8<br>mean risk 0.0056<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_556ad554cef5ad63d35a7725d609f4c5 = L.rectangle(
+                [[33.85, 36.0], [33.949999999999996, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fece6a", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_556ad554cef5ad63d35a7725d609f4c5.bindTooltip(
+                `<div>
+                     cell 8_9<br>mean risk 0.0065<br>actual fire days 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9c8be52eca636db2c86a7172f0beef88 = L.rectangle(
+                [[33.95, 36.1], [34.05, 36.199999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee289", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_9c8be52eca636db2c86a7172f0beef88.bindTooltip(
+                `<div>
+                     cell 9_10<br>mean risk 0.0056<br>actual fire days 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ec89738ab109f8ba6d7c274eb105fa60 = L.rectangle(
+                [[33.95, 36.2], [34.05, 36.3]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffec9d", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_ec89738ab109f8ba6d7c274eb105fa60.bindTooltip(
+                `<div>
+                     cell 9_11<br>mean risk 0.0051<br>actual fire days 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_59cd3276c80cbb51381373a15de21e37 = L.rectangle(
+                [[33.95, 36.300000000000004], [34.05, 36.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ae", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_59cd3276c80cbb51381373a15de21e37.bindTooltip(
+                `<div>
+                     cell 9_12<br>mean risk 0.0047<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_cf9677c79958cead9319831e7230c7f5 = L.rectangle(
+                [[33.95, 36.400000000000006], [34.05, 36.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff1a9", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_cf9677c79958cead9319831e7230c7f5.bindTooltip(
+                `<div>
+                     cell 9_13<br>mean risk 0.0048<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6f843217b37d7aa1bd283f0f2043249c = L.rectangle(
+                [[33.95, 36.5], [34.05, 36.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff7b7", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6f843217b37d7aa1bd283f0f2043249c.bindTooltip(
+                `<div>
+                     cell 9_14<br>mean risk 0.0045<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8d7f5c3824aea03369cbf2b76d45f748 = L.rectangle(
+                [[33.95, 35.300000000000004], [34.05, 35.4]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_8d7f5c3824aea03369cbf2b76d45f748.bindTooltip(
+                `<div>
+                     cell 9_2<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_82801e5d614aada1a61b7116a67c7a00 = L.rectangle(
+                [[33.95, 35.400000000000006], [34.05, 35.5]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9be", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_82801e5d614aada1a61b7116a67c7a00.bindTooltip(
+                `<div>
+                     cell 9_3<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fef63d7784b3648e5458ecc5c5dede05 = L.rectangle(
+                [[33.95, 35.5], [34.05, 35.599999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff9bd", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_fef63d7784b3648e5458ecc5c5dede05.bindTooltip(
+                `<div>
+                     cell 9_4<br>mean risk 0.0043<br>actual fire days 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_93885947283e96d6b3455ffd854fe388 = L.rectangle(
+                [[33.95, 35.6], [34.05, 35.699999999999996]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe590", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_93885947283e96d6b3455ffd854fe388.bindTooltip(
+                `<div>
+                     cell 9_5<br>mean risk 0.0055<br>actual fire days 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_63a774e1ce419d0dee9958c98d01af28 = L.rectangle(
+                [[33.95, 35.7], [34.05, 35.8]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffeda0", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_63a774e1ce419d0dee9958c98d01af28.bindTooltip(
+                `<div>
+                     cell 9_6<br>mean risk 0.0050<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1133ba7c14586a68880dda153c42d3ce = L.rectangle(
+                [[33.95, 35.800000000000004], [34.05, 35.9]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffec9f", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_1133ba7c14586a68880dda153c42d3ce.bindTooltip(
+                `<div>
+                     cell 9_7<br>mean risk 0.0051<br>actual fire days 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2297e77c45312095771cb3bd2b4f01a6 = L.rectangle(
+                [[33.95, 35.900000000000006], [34.05, 36.0]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedb7a", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_2297e77c45312095771cb3bd2b4f01a6.bindTooltip(
+                `<div>
+                     cell 9_8<br>mean risk 0.0061<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6ff7de134d0a9bcd752187ba9a286e3a = L.rectangle(
+                [[33.95, 36.0], [34.05, 36.099999999999994]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedb7b", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_884ef08ab6dad3cb2104c073aa5aa1a5);
+        
+    
+            rectangle_6ff7de134d0a9bcd752187ba9a286e3a.bindTooltip(
+                `<div>
+                     cell 9_9<br>mean risk 0.0060<br>actual fire days 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

@@ -1,0 +1,77 @@
+{
+  "conflict_window": "2023-10-01 .. 2024-12-31, lat < 33.5",
+  "full_test": {
+    "n_rows": 171550,
+    "n_fires": 1191,
+    "base_rate": 0.00694258233751093,
+    "pr_auc": 0.06442121095803428,
+    "roc_auc": 0.8392500133897611,
+    "capture_top_1pct": 0.15449202350965574,
+    "capture_top_5pct": 0.3979848866498741,
+    "capture_top_10pct": 0.563392107472712,
+    "operational": {
+      "top_1pct": {
+        "flagged": 1715,
+        "fires_found": 184,
+        "capture": 0.15449202350965574,
+        "precision": 0.10728862973760933,
+        "false_alarm_rate": 0.8927113702623907,
+        "lift": 15.453706491592678
+      },
+      "top_5pct": {
+        "flagged": 8577,
+        "fires_found": 474,
+        "capture": 0.3979848866498741,
+        "precision": 0.055264078349073105,
+        "false_alarm_rate": 0.9447359216509269,
+        "lift": 7.960161747089413
+      },
+      "top_10pct": {
+        "flagged": 17155,
+        "fires_found": 671,
+        "capture": 0.563392107472712,
+        "precision": 0.039113960944331096,
+        "false_alarm_rate": 0.9608860390556689,
+        "lift": 5.63392107472712
+      }
+    }
+  },
+  "conflict_excluded": {
+    "n_rows": 149590,
+    "n_fires": 814,
+    "base_rate": 0.0054415402099070795,
+    "pr_auc": 0.031335670435774204,
+    "roc_auc": 0.8116950449988036,
+    "capture_top_1pct": 0.08722358722358722,
+    "capture_top_5pct": 0.33046683046683045,
+    "capture_top_10pct": 0.4926289926289926,
+    "operational": {
+      "top_1pct": {
+        "flagged": 1495,
+        "fires_found": 71,
+        "capture": 0.08722358722358722,
+        "precision": 0.04749163879598662,
+        "false_alarm_rate": 0.9525083612040134,
+        "lift": 8.727609640653117
+      },
+      "top_5pct": {
+        "flagged": 7479,
+        "fires_found": 269,
+        "capture": 0.33046683046683045,
+        "precision": 0.035967375317555825,
+        "false_alarm_rate": 0.9640326246824442,
+        "lift": 6.609778468984246
+      },
+      "top_10pct": {
+        "flagged": 14959,
+        "fires_found": 401,
+        "capture": 0.4926289926289926,
+        "precision": 0.026806604719566817,
+        "false_alarm_rate": 0.9731933952804331,
+        "lift": 4.926289926289926
+      }
+    }
+  },
+  "excluded_rows": 21960,
+  "excluded_fires": 377
+}

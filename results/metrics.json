@@ -1,0 +1,31 @@
+{
+  "test_period": "2024-01-01 .. 2025-12-30",
+  "test_rows": 171550,
+  "test_fire_days": 1191,
+  "base_rate": 0.00694258233751093,
+  "full": {
+    "pr_auc": 0.06442121095803428,
+    "roc_auc": 0.8392500133897611,
+    "capture_top_1pct": 0.15449202350965574,
+    "capture_top_5pct": 0.3979848866498741,
+    "capture_top_10pct": 0.563392107472712,
+    "best_iteration": 37,
+    "n_features": 29
+  },
+  "weather_only": {
+    "pr_auc": 0.02735699170704236,
+    "roc_auc": 0.8057864458691469,
+    "capture_top_1pct": 0.056255247691015954,
+    "capture_top_5pct": 0.2611251049538203,
+    "capture_top_10pct": 0.45591939546599497,
+    "best_iteration": 534,
+    "n_features": 26
+  },
+  "climatology_baseline": {
+    "pr_auc": 0.011840978015238325,
+    "roc_auc": 0.6754239845032348,
+    "capture_top_1pct": 0.01343408900083963,
+    "capture_top_5pct": 0.055415617128463476,
+    "capture_top_10pct": 0.1486146095717884
+  }
+}
