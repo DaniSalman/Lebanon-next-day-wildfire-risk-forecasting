@@ -1,24 +1,16 @@
-# --- Secrets ---------------------------------------------------------
 .env
 
-# --- Python ----------------------------------------------------------
 __pycache__/
 *.pyc
 .venv/
 venv/
 
-# --- Bulk data -------------------------------------------------------
-# Regenerate with the fetch scripts. fires.csv and the trained model are
-# kept so the repo can be inspected and re-run without a FIRMS key.
+
 data/raw/*
 !data/raw/fires.csv
 data/processed/*
 !data/processed/model.txt
 *.parquet
 
-# --- Generated intermediates ----------------------------------------
 report/report.html
 
-# --- Personal prep, not part of the deliverable ----------------------
-report/video_script.md
-report/video_script_read_aloud.md
